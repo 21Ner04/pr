@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+plotly
+pyarrow
+python-pptx
+sqlalchemy
+jupyter
+nbformat
+nbconvert

@@ -1,0 +1,16 @@
+# Бинарные артефакты и кэши — не коммитим
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.csv
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Локальные заметки и сгенерированные артефакты (не часть Git-репозитория)
+SPEECH.md
+
+reports/presentation.pdf
+reports/presentation.pptx
