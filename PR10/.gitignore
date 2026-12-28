@@ -12,5 +12,3 @@ __pycache__/
 # Локальные заметки и сгенерированные артефакты (не часть Git-репозитория)
 SPEECH.md
 
-reports/presentation.pdf
-reports/presentation.pptx
